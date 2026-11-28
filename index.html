@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#02040a">
+  <meta name="description" content="Varsha Yadav — Full Stack Developer building modern, responsive and user-friendly websites.">
+  <title>Varsha Yadav — Full Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="circular-carousel.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="images/varsha.webp" type="image/webp">
+
+  <script>
+    /* Hides the hero intro elements only while the animation script is about to run (prevents a flash).
+       script.js removes the class when it starts; the timeout is a safety net if scripts fail. */
+    document.documentElement.classList.add('intro-pending');
+    setTimeout(function () { document.documentElement.classList.remove('intro-pending'); }, 4000);
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Fixed black + blue lighting: stays at full strength on every section -->
+<div class="site-light" aria-hidden="true"><i class="light-a"></i><i class="light-b"></i><i class="light-beam"></i></div>
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#home" aria-label="Varsha Yadav — home">
+    <span class="brand-mark">V</span><span class="brand-name">Varsha Yadav</span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  <nav id="navLinks" class="nav-links" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="home" aria-labelledby="heroTitle">
+  <div class="hero-stage" aria-hidden="true">
+    <div class="side-rays" id="sideRays"></div>
+    <div class="hero-spot"></div>
+    <div class="hero-fog fog-a"></div>
+    <div class="hero-fog fog-b"></div>
+    <div class="hero-floor"><div class="perspective-grid" id="perspectiveGrid"></div></div>
+  </div>
+
+  <div class="hero-inner section-wrap">
+    <div class="hero-copy">
+      <h1 id="heroTitle" class="hero-title" data-intro><span class="hero-hi">Hi, I’m</span> Varsha Yadav</h1>
+      <p class="hero-role" data-intro>Full Stack Developer</p>
+      <p class="hero-intro" data-intro>I build thoughtful, <strong>responsive and user-friendly websites</strong> that turn ideas into <strong >meaningful digital experiences</strong>.</p>
+      <div class="hero-actions" data-intro>
+        <a class="button button-primary" href="#projects">Explore my work</a>
+        <a class="button button-outline" href="assets/Varsha-Yadav-Resume.pdf" download>Download resume</a>
+      </div>
+      <ul class="social-row" aria-label="Social links" data-intro>
+        <li><a href="https://github.com/vy9635145-ux" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/varsha-yadav-3905a0390" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a></li>
+        <li><a href="mailto:vy9635145@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2 7.4 5.6L19.4 7H4.6zM4 17h16V9.2l-8 6-8-6V17z"/></svg>Email</a></li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" id="heroVisual">
+      <div class="hero-ring" aria-hidden="true"></div>
+      <div class="walker" id="walker">
+        <div class="walker-shadow" aria-hidden="true"></div>
+        <img src="images/varsha.webp" alt="Varsha Yadav, full-length portrait in a navy waistcoat and trousers, carrying a brown folder" width="800" height="1200" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about" aria-labelledby="aboutTitle">
+  <div class="section-wrap about-grid">
+    <div class="about-card" data-reveal>
+      <div id="profileCard"></div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow" data-reveal><span>01</span> A little about me</p>
+      <p class="about-tagline" data-reveal>Curious mind. Thoughtful design. Code with purpose.</p>
+      <span class="chip" data-reveal>Learning by building</span>
+      <h2 id="aboutTitle" class="section-title" data-reveal>Turning ideas into digital experiences.</h2>
+      <p data-reveal>I’m a <strong>BCA student and web developer</strong> who enjoys creating <strong>practical, modern and easy-to-use websites</strong>. I like exploring how things work, solving problems with code, and improving every project one step at a time.</p>
+      <p data-reveal>From designing the interface to building useful functionality, I focus on making websites feel <strong>clear, responsive and purposeful</strong>.</p>
+      <ul class="about-points" data-reveal>
+        <li><span class="pt-icon" aria-hidden="true">&#10035;</span><div><strong>Design with care</strong><small>Clean, accessible interfaces</small></div></li>
+        <li><span class="pt-icon" aria-hidden="true">&#8984;</span><div><strong>Build with purpose</strong><small>Useful real-world projects</small></div></li>
+      </ul>
+      <a class="text-link" href="#contact" data-reveal>Let’s create something together</a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills" id="skills" aria-labelledby="skillsTitle">
+  <div class="section-wrap">
+    <header class="section-head" data-reveal>
+      <p class="eyebrow"><span>02</span> Skills</p>
+      <h2 id="skillsTitle" class="section-title">Technical skills</h2>
+      <p>The tools I use to bring ideas to life. Bars are visual highlights, not formal test scores.</p>
+    </header>
+    <div class="skill-orbit" id="skillOrbit" data-reveal role="group" aria-label="Technical skills rotating in an ellipse">
+      <div class="orbit-ring" aria-hidden="true"></div>
+      <div class="orbit-stage">
+        <article class="skill-card"><h3>HTML5</h3><p>Semantic structure for accessible web pages.</p><div class="skill-line"><span style="--w:88%"></span></div></article>
+        <article class="skill-card"><h3>CSS3</h3><p>Responsive layouts, styling and motion.</p><div class="skill-line"><span style="--w:82%"></span></div></article>
+        <article class="skill-card"><h3>JavaScript</h3><p>Interactive interfaces and browser logic.</p><div class="skill-line"><span style="--w:72%"></span></div></article>
+        <article class="skill-card"><h3>C / C++</h3><p>Programming fundamentals and problem solving.</p><div class="skill-line"><span style="--w:70%"></span></div></article>
+        <article class="skill-card"><h3>Node.js</h3><p>Learning backend development with JavaScript.</p><div class="skill-line"><span style="--w:55%"></span></div></article>
+        <article class="skill-card"><h3>PostgreSQL</h3><p>Working with relational data and queries.</p><div class="skill-line"><span style="--w:52%"></span></div></article>
+        <article class="skill-card"><h3>Express.js</h3><p>Backend routing and API fundamentals.</p><div class="skill-line"><span style="--w:45%"></span></div></article>
+        <article class="skill-card"><h3>Git &amp; GitHub</h3><p>Version control and project collaboration.</p><div class="skill-line"><span style="--w:58%"></span></div></article>
+        <article class="skill-card"><h3>Docker</h3><p>Learning container-based development.</p><div class="skill-line"><span style="--w:35%"></span></div></article>
+        <article class="skill-card"><h3>Responsive UI</h3><p>Layouts for mobile, tablet and desktop.</p><div class="skill-line"><span style="--w:70%"></span></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects" aria-labelledby="projectsTitle">
+  <div class="section-wrap">
+    <header class="section-head" data-reveal>
+      <p class="eyebrow"><span>03</span> Work</p>
+      <h2 id="projectsTitle" class="section-title">Projects I’ve built</h2>
+      <p>Real websites that are live today.</p>
+    </header>
+
+    <!-- One project per card. To add one, copy a whole <article class="ps-slide"> and edit it. -->
+    <div class="scroll-stack scroll-stack--window" id="projectStack" role="region" aria-label="Projects">
+
+        <article class="ps-slide">
+          <div class="ps-media">
+            <span class="ps-badge">Client project</span>
+            <span class="ps-live"><i></i>Live</span>
+            <div class="ps-device" aria-hidden="true">
+              <div class="ps-bar"><i></i><i></i><i></i><span>sainik-library.onrender.com</span></div>
+              <div class="ps-screen">
+                <div class="mk-nav"><b></b><span></span><span></span><span></span></div>
+                <div class="mk-hero"><div class="mk-title"></div><div class="mk-line"></div><div class="mk-line short"></div><div class="mk-btn"></div></div>
+                <div class="mk-cards"><em></em><em></em><em></em></div>
+              </div>
+            </div>
+          </div>
+          <div class="ps-info">
+            <span class="ps-num" aria-hidden="true">01</span>
+            <h3>Sainik Library</h3>
+            <p class="ps-desc">Library website built for client <strong>Golpa Yadav</strong>, who runs a library — from interface to database.</p>
+            <dl class="ps-meta">
+              <div><dt>Type</dt><dd>Client project</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; development</dd></div>
+              <div><dt>Status</dt><dd>Live</dd></div>
+            </dl>
+            <ul class="ps-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li></ul>
+            <div class="ps-actions">
+              <a class="button button-primary" href="https://sainik-library.onrender.com" target="_blank" rel="noopener noreferrer">Live demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="ps-slide" style="--a1:#38bdf8; --a1-rgb:56,189,248; --a2:#6366f1; --a2-rgb:99,102,241">
+          <div class="ps-media">
+            <span class="ps-badge">Travel website</span>
+            <span class="ps-live"><i></i>Live</span>
+            <div class="ps-device" aria-hidden="true">
+              <div class="ps-bar"><i></i><i></i><i></i><span>karnataka-tour.onrender.com</span></div>
+              <div class="ps-screen">
+                <div class="mk-nav"><b></b><span></span><span></span><span></span></div>
+                <div class="mk-hero"><div class="mk-title"></div><div class="mk-line"></div><div class="mk-line short"></div><div class="mk-btn"></div></div>
+                <div class="mk-cards"><em></em><em></em><em></em></div>
+              </div>
+            </div>
+          </div>
+          <div class="ps-info">
+            <span class="ps-num" aria-hidden="true">02</span>
+            <h3>Karnataka Tour</h3>
+            <p class="ps-desc">A travel website to explore Karnataka — Hampi, Coorg, Mysuru, Gokarna and more — with history, language and a built-in translator.</p>
+            <dl class="ps-meta">
+              <div><dt>Type</dt><dd>Travel website</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; development</dd></div>
+              <div><dt>Status</dt><dd>Live</dd></div>
+            </dl>
+            <ul class="ps-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="ps-actions">
+              <a class="button button-primary" href="https://karnataka-tour.onrender.com" target="_blank" rel="noopener noreferrer">Live demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="ps-slide" style="--a1:#60a5fa; --a1-rgb:96,165,250; --a2:#a5b4fc; --a2-rgb:165,180,252">
+          <div class="ps-media">
+            <span class="ps-badge">Hackathon project</span>
+            <span class="ps-live"><i></i>Live</span>
+            <div class="ps-device" aria-hidden="true">
+              <div class="ps-bar"><i></i><i></i><i></i><span>Pips-Little-Dream-Nursery</span></div>
+              <div class="ps-screen">
+                <div class="mk-nav"><b></b><span></span><span></span><span></span></div>
+                <div class="mk-hero"><div class="mk-title"></div><div class="mk-line"></div><div class="mk-line short"></div><div class="mk-btn"></div></div>
+                <div class="mk-cards"><em></em><em></em><em></em></div>
+              </div>
+            </div>
+          </div>
+          <div class="ps-info">
+            <span class="ps-num" aria-hidden="true">03</span>
+            <h3>Pip’s Little Dream Nursery</h3>
+            <p class="ps-desc">A playful bedtime world with a lullaby music box, nightlights, a storybook, a drawing board and a delivery game. Built for a 48-hour hackathon.</p>
+            <dl class="ps-meta">
+              <div><dt>Type</dt><dd>Hackathon project</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; development</dd></div>
+              <div><dt>Status</dt><dd>Live</dd></div>
+            </dl>
+            <ul class="ps-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="ps-actions">
+              <a class="button button-primary" href="https://vy9635145-ux.github.io/Pips-Little-Dream-Nursery/" target="_blank" rel="noopener noreferrer">Live demo</a>
+            </div>
+          </div>
+        </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT PROJECTS -->
+<section class="section clients" id="clients" aria-labelledby="clientsTitle">
+  <div class="section-wrap">
+    <header class="section-head" data-reveal>
+      <p class="eyebrow"><span>04</span> Clients</p>
+      <h2 id="clientsTitle" class="section-title">Client projects</h2>
+      <p>Work built for real people with real needs.</p>
+    </header>
+    <div class="client-grid">
+      <!-- To add another client, copy this whole <article> and change the text. -->
+      <article class="client-card" data-reveal>
+        <div class="client-top"><small>Client</small><h3>Golpa Yadav</h3></div>
+        <p>Runs a library and needed a clear, reliable website for it.</p>
+        <div class="client-done"><small>Delivered</small><h4>Sainik Library website</h4></div>
+        <a class="text-link" href="https://sainik-library.onrender.com" target="_blank" rel="noopener noreferrer">Visit live site</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES: circular carousel (list of certificates is in #certData below) -->
+<section class="section certificates" id="certificates" aria-labelledby="certTitle">
+  <div class="section-wrap">
+    <header class="section-head" data-reveal>
+      <p class="eyebrow"><span>05</span> Certificates</p>
+      <h2 id="certTitle" class="section-title">Certifications &amp; achievements</h2>
+      <p>Diploma, internships, hackathons and competitions.</p>
+    </header>
+
+    <div class="cslider" id="certSlider" data-reveal role="region" aria-roledescription="carousel" aria-label="Certificates">
+      <button class="round-btn cs-arrow cs-prev" id="csPrev" type="button" aria-label="Previous certificate">&#8249;</button>
+      <div class="circular-carousel" id="certCarousel" data-shape="panorama" data-axis="y" data-draggable tabindex="0" aria-label="Certificates. Use arrow keys, drag, or the arrows to rotate; press Enter to open."></div>
+      <button class="round-btn cs-arrow cs-next" id="csNext" type="button" aria-label="Next certificate">&#8250;</button>
+    </div>
+    <!-- Certificate list (read by script.js). To add one, copy a whole <li> and put the image in certificates/. -->
+    <ol id="certData" hidden>
+      <li data-src="certificates/adca.jpg" data-title="ADCA — Advanced Diploma in Computer Application" data-alt="ADCA diploma certificate" data-name="ADCA Diploma" data-sub="Advanced Diploma in Computer Application · Om Sai Computer Institute · Jul 2025"></li>
+      <li data-src="certificates/internship-ai-web-development.jpg" data-title="AI Web Development Internship — Inamigos Foundation" data-alt="AI Web Development internship certificate" data-name="AI Web Development Internship" data-sub="Inamigos Foundation · 24 Oct – 7 Nov 2026"></li>
+      <li data-src="certificates/internship-graphic-designing.jpg" data-title="Graphic Designing Internship — InAmigos Foundation" data-alt="Graphic Designing internship certificate" data-name="Graphic Designing Internship" data-sub="InAmigos Foundation · 4 – 17 Nov 2025"></li>
+      <li data-src="certificates/shinchan-hackathon-2026.jpg" data-title="Shinchan Online Hackathon 2026 — Top 100" data-alt="Shinchan Online Hackathon 2026 certificate of achievement" data-name="Shinchan Online Hackathon 2026" data-sub="Top 100 · Devengers · 31 Oct – 1 Nov 2026"></li>
+      <li data-src="certificates/ai-quiz-off-2026.jpg" data-title="AI Quiz Off 2026 — Rank 16" data-alt="AI Quiz Off 2026 certificate of achievement" data-name="AI Quiz Off 2026" data-sub="Rank 16 of 3,410 ranked participants · Devengers"></li>
+      <li data-src="certificates/hack-devengers-2.jpg" data-title="Hack Devengers 2.0 — Participation" data-alt="Hack Devengers 2.0 certificate of participation" data-name="Hack Devengers 2.0" data-sub="Certificate of Participation · Devengers"></li>
+      <li data-src="certificates/hax-baby-hackathon.jpg" data-title="Baby’s First Website Hackathon — Top 30%" data-alt="haX.baby Baby’s First Website hackathon certificate" data-name="Baby’s First Website Hackathon" data-sub="Top 30% (rank 67 of 228) · haX.baby · 17–19 Oct 2026"></li>
+      <li data-src="certificates/podar-startupthon.jpg" data-title="Podar Startupthon 2K26 — Participation" data-alt="Podar Startupthon 2K26 certificate of participation" data-name="Podar Startupthon 2K26" data-sub="Grand Finale · Podar Eduspace · Oct 2026"></li>
+    </ol>
+  </div>
+</section>
+
+<dialog class="certificate-modal" id="certificateModal" aria-label="Certificate preview">
+  <button class="modal-close" id="certificateClose" type="button" aria-label="Close certificate">&times;</button>
+  <img id="certificateModalImage" alt="">
+  <p id="certificateModalTitle"></p>
+</dialog>
+
+<!-- SERVICES -->
+<section class="section services" id="services" aria-labelledby="servicesTitle">
+  <div class="section-wrap">
+    <header class="section-head" data-reveal>
+      <p class="eyebrow"><span>06</span> Services</p>
+      <h2 id="servicesTitle" class="section-title">Services I offer</h2>
+      <p>Flexible website solutions for ideas and small businesses.</p>
+    </header>
+    <div class="service-grid">
+      <article class="service-card" data-reveal><h3>Website Development</h3><p>Responsive websites with clear structure, polished styling and useful interactions.</p><a href="#contact" class="text-link" data-service="Website Development">Discuss a project</a></article>
+      <article class="service-card" data-reveal><h3>Business Websites</h3><p>Professional online presence for local businesses, services and personal brands.</p><a href="#contact" class="text-link" data-service="Business Website">Discuss a project</a></article>
+      <article class="service-card" data-reveal><h3>Website Improvements</h3><p>Layout updates, responsive fixes, visual refreshes and small functionality improvements.</p><a href="#contact" class="text-link" data-service="Website Improvements">Discuss a project</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section pricing" id="pricing" aria-labelledby="pricingTitle">
+  <div class="section-wrap">
+    <header class="section-head" data-reveal>
+      <p class="eyebrow"><span>07</span> Pricing</p>
+      <h2 id="pricingTitle" class="section-title">Pricing guide</h2>
+      <p>Starting estimates — final cost depends on your requirements.</p>
+    </header>
+    <div class="pricing-grid">
+      <article class="price-card" data-reveal><span class="price-label">Starter</span><h3>Landing Page</h3><p>A clean start for a personal or single-offer website.</p><div class="price"><sup>₹</sup>499<span> / starting</span></div><ul><li>One-page website</li><li>Mobile responsive layout</li><li>Basic contact links</li><li>Simple animations</li></ul><button class="button button-outline choose-plan" type="button" data-plan="Landing Page — ₹499+">Choose plan</button></article>
+      <article class="price-card" data-reveal><span class="price-label">Personal</span><h3>Portfolio Website</h3><p>Showcase your skills, work and professional profile.</p><div class="price"><sup>₹</sup>999<span> / starting</span></div><ul><li>Up to 3 pages/sections</li><li>Responsive design</li><li>Project showcase</li><li>Contact links and animations</li></ul><button class="button button-outline choose-plan" type="button" data-plan="Portfolio Website — ₹999+">Choose plan</button></article>
+      <article class="price-card popular" data-reveal><span class="popular-badge">Most popular</span><span class="price-label">Business</span><h3>Business Website</h3><p>A professional website for a growing small business.</p><div class="price"><sup>₹</sup>1,999<span> / starting</span></div><ul><li>Up to 5–6 pages</li><li>Custom responsive design</li><li>Contact form setup</li><li>Advanced UI animations</li></ul><button class="button button-primary choose-plan" type="button" data-plan="Business Website — ₹1,999+">Choose plan</button></article>
+      <article class="price-card" data-reveal><span class="price-label">Custom</span><h3>Advanced Website</h3><p>Custom functionality for projects with bigger needs.</p><div class="price"><sup>₹</sup>2,999<span>+ / estimate</span></div><ul><li>Custom page layouts</li><li>Backend/database by scope</li><li>Custom features</li><li>Deployment assistance</li></ul><button class="button button-outline choose-plan" type="button" data-plan="Advanced Website — ₹2,999+">Discuss plan</button></article>
+    </div>
+    <p class="pricing-note">Prices are indicative starting estimates. Domain, hosting, paid services, backend complexity and ongoing maintenance may cost extra. A final quote is shared after discussing the project.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact" aria-labelledby="contactTitle">
+  <div class="section-wrap contact-panel" data-reveal>
+    <div class="contact-copy">
+      <p class="eyebrow"><span>08</span> Contact</p>
+      <h2 id="contactTitle" class="section-title">Let’s build something meaningful.</h2>
+      <p>Have a <strong>website idea</strong> or want to <strong>improve an existing one</strong>? Send a few details and let’s talk about it.</p>
+      <ul class="contact-links">
+        <li>
+          <a href="mailto:vy9635145@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2 7.4 5.6L19.4 7H4.6zM4 17h16V9.2l-8 6-8-6V17z"/></svg>
+            <span><strong>Email</strong><small>vy9635145@gmail.com</small></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/vy9635145-ux" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            <span><strong>GitHub</strong><small>View my code</small></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/varsha-yadav-3905a0390" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            <span><strong>LinkedIn</strong><small>Let’s connect</small></span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <form class="contact-form" id="contactForm" novalidate>
+      <h3>Tell me about your project</h3>
+      <div class="form-row">
+        <label>Full name<input name="name" type="text" placeholder="Your name" required minlength="2" autocomplete="name"></label>
+        <label>Email address<input name="email" type="email" placeholder="you@example.com" required autocomplete="email"></label>
+      </div>
+      <label>I’m interested in
+        <select name="service" id="serviceSelect">
+          <option value="">Choose a service</option>
+          <option>Website Development</option><option>Business Website</option><option>Website Improvements</option>
+          <option>Landing Page — ₹499+</option><option>Portfolio Website — ₹999+</option>
+          <option>Business Website — ₹1,999+</option><option>Advanced Website — ₹2,999+</option><option>Other</option>
+        </select>
+      </label>
+      <label>Project details<textarea name="message" rows="4" placeholder="Tell me a little about what you need…" required minlength="10"></textarea></label>
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <button class="button button-primary" type="submit">Send project enquiry</button>
+      <p class="form-note">Your enquiry is sent straight to my email. Nothing is stored on this website.</p>
+      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <a class="brand" href="#home"><span class="brand-mark">V</span><span class="brand-name">Varsha Yadav</span></a>
+  <nav aria-label="Footer"><a href="#services">Services</a><a href="#certificates">Certificates</a><a href="#pricing">Pricing</a><a href="mailto:vy9635145@gmail.com">Email</a><a href="#home">Back to top</a></nav>
+  <small>© <span id="year"></span> Varsha Yadav. Designed &amp; built with care.</small>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="siderays.js" defer></script>
+<script src="profilecard.js" defer></script>
+<script src="scrollstack.js" defer></script>
+<script src="perspective-grid.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
